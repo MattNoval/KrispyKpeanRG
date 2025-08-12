@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KrispyKleanR&G – Roof & Gutter Cleaning</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f9f9f9;
+            color: #222;
+        }
+        header {
+            background: black;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        header img {
+            height: 60px;
+        }
+        nav a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #ccc;
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                        url('hero-image.jpg') no-repeat center center/cover;
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+        .hero p {
+            font-size: 1.2em;
+        }
+        section {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+        }
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .service {
+            flex: 1 1 45%;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .service h3 {
+            color: black;
+        }
+        #contact a {
+            color: black;
+            text-decoration: none;
+        }
+        #contact a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            background: black;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        @media (max-width: 768px) {
+            .services {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="logo.jpeg" alt="KrispyKleanR&G Logo">
+    <nav>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>KrispyKleanR&G</h1>
+    <p>Roof & Gutter Cleaning – West Sacramento, CA</p>
+    <p>Keeping your home clean, safe, and beautiful.</p>
+</div>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service">
+            <h3>Roof Cleaning</h3>
+            <p>We remove dirt, moss, and debris to extend the life of your roof and keep it looking fresh.</p>
+        </div>
+        <div class="service">
+            <h3>Gutter Cleaning</h3>
+            <p>We clear out leaves and buildup to prevent water damage and keep your gutters flowing smoothly.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Phone:</strong> <a href="tel:+19162980101">(916) 298-0101</a></p>
+    <p><strong>Email:</strong> <a href="mailto:KrispyKleanRG@gmail.com">KrispyKleanRG@gmail.com</a></p>
+    <p><strong>Location:</strong> West Sacramento, California</p>
+</section>
+
+<footer>
+    <p>&copy; 2025 KrispyKleanR&G – Roof & Gutter Cleaning</p>
+</footer>
+
+</body>
+</html>
